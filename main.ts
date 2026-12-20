@@ -1,9 +1,9 @@
-/* The Glove-Box Card: one excuse, written exactly as judged. */
+/* The Bath-Day Loofah: one excuse, written exactly as judged. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const excuse =
-  "I remembered at 3:14 a.m., bought a gas-station card, then left it in my glove box — evidence I almost became a good friend.";
+  "My calendar said 'Mum's birthday,' I read 'Mum's bath day,' bought her a loofah, and spent all week feeling weirdly proud of myself.";
 
 /* Gate guard: fail loudly rather than ever emit an invalid entry. */
 if (!excuse.trim() || excuse.includes("\n") || [...excuse].length > 200) {
