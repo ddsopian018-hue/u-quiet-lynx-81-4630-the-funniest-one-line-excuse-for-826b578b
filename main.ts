@@ -1,4 +1,5 @@
-/* The Bath-Day Loofah: one excuse, written exactly as judged. */
+/* The Bath-Day Loofah: one excuse, written exactly as judged.
+   v2 changed hinge: calendar misread + loofah + misplaced pride. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
